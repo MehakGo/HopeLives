@@ -1,0 +1,4 @@
+- [x] Add media query for tablets (768px to 1024px): Adjust hero overlay padding, font sizes, image height for better fit.
+- [x] Add media query for desktops (>1024px): Increase hero overlay size, fonts, padding for larger screens.
+- [x] Adjust main sections padding and max-width for responsive scaling.
+- [x] Test responsiveness by launching browser and checking different screen sizes.

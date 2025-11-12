@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HopeLives — Cancer Awareness & Support</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HERO -->
+  <header class="hero">
+    <img src="images/banner.jpg" alt="Banner: sunrise and hands" class="hero-img">
+    <div class="hero-overlay">
+      <h1>HopeLives</h1>
+      <p class="tagline">Spreading awareness. Sharing courage. Standing together against cancer.</p>
+      <button id="learnMoreBtn" class="btn">Join the Movement</button>
+
+    </div>
+  </header>
+
+  <!-- PERSONAL MESSAGE -->
+  <main>
+    <section class="personal" id="about">
+      <h2>About HopeLives</h2>
+      <p>
+        Cancer touches lives in ways words can’t always describe. Every story, every survivor,
+        every act of kindness reminds us: hope heals. I built this small space to hold those stories
+        and to offer a gentle message of support.
+      </p>
+    </section>
+
+    <!-- QUOTES -->
+    <section id="quote-section" class="quotes">
+      <h2>💬 Words That Heal</h2>
+      <div class="quote-box">
+        <p id="quote-text">Loading message...</p>
+        <p id="quote-author"></p>
+        <div class="quote-controls">
+          <button id="newQuoteBtn" class="btn small">New Message</button>
+          <button id="shareQuoteBtn" class="btn small ghost">Copy</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section id="contact" class="contact">
+      <h2>💌 Share Your Story or Message</h2>
+      <p class="muted">Your words might inspire someone fighting their hardest battle.</p>
+
+      <form id="contactForm" novalidate>
+        <input type="text" id="name" name="name" placeholder="Your Name (optional)" />
+        <input type="email" id="email" name="email" placeholder="Your Email (optional)" />
+        <textarea id="message" name="message" placeholder="Write your story or message of hope..." required></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn">Send With Love</button>
+        </div>
+        
+      </form>
+
+    
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>You're not alone. Every step toward awareness saves a life.</p>
+    <div class="signature">Created with care by Mehak 💖</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
